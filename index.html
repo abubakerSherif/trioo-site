@@ -1,29 +1,147 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Trioo | Coming soon</title>
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      text-align: center;
-      font-family: system-ui, sans-serif;
-      background: #101828;
-      color: #fff;
-    }
-    h1 { font-size: clamp(3rem, 12vw, 6rem); margin: 0; }
-    p { font-size: 1.25rem; color: #cbd5e1; margin: 0.75rem 0; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trioo | Coming soon</title>
+<meta name="description" content="Trioo. Our new website is coming soon.">
+<meta name="theme-color" content="#d9eee8">
+<style>
+:root{--ink:#17323a;--teal:#1c7f7a;--coral:#ea6546;--sun:#f4b53a;--bg:#d9eee8;--ground:#b9ddd3}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:linear-gradient(var(--bg) 0 60%,var(--ground) 60%);color:var(--ink);font-family:"Avenir Next","Segoe UI",Tahoma,system-ui,sans-serif}
+main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(20px,4vh,40px);padding:24px 16px 40px;background:var(--bg)}
+svg{display:block;width:min(100%,900px,112vh);height:auto;overflow:visible}
+.copy{text-align:center}
+h1{margin:0;font-size:clamp(1.5rem,4.6vw,2.4rem);line-height:1.2;font-weight:700;text-wrap:balance}
+p{margin:.45em 0 0;font-size:clamp(1.3rem,4vw,1.9rem);line-height:1.5}
+.ln{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.letter{fill:none;stroke-width:34;stroke-linejoin:round}
+.key{animation:key .01s linear backwards;animation-delay:.4s}
+.k2{animation-delay:.7s}.k3{animation-delay:1s}.k4{animation-delay:1.3s}.k5{animation-delay:1.6s}
+@keyframes key{from{opacity:0}}
+.caret{animation:caret 1.1s step-end infinite}
+@keyframes caret{50%{opacity:0}}
+.cw,.ccw{animation:spin 3.2s linear infinite}
+.ccw{animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.bob{animation:bob 2.8s ease-in-out infinite alternate}
+.b2{animation-delay:-1s}.b3{animation-delay:-1.9s}
+@keyframes bob{to{transform:translateY(-4px)}}
+.wave{transform-origin:28px -148px;animation:wave 1.1s ease-in-out infinite alternate}
+@keyframes wave{from{transform:rotate(-7deg)}to{transform:rotate(9deg)}}
+.type{animation:type .24s ease-in-out infinite alternate}
+.type.alt{animation-delay:-.24s}
+@keyframes type{to{transform:translateY(-4px)}}
+.eyes{transform-box:fill-box;transform-origin:center;animation:blink 4.4s infinite}
+.b2 .eyes{animation-delay:-1.5s}.b3 .eyes{animation-delay:-3s}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.code path{stroke-dasharray:1;animation:code 5s infinite backwards}
+.code path:nth-child(2){animation-delay:.5s}.code path:nth-child(3){animation-delay:1s}.code path:nth-child(4){animation-delay:1.5s}
+@keyframes code{0%{stroke-dashoffset:1}14%,85%{stroke-dashoffset:0;opacity:1}92%,100%{stroke-dashoffset:0;opacity:0}}
+@media (prefers-reduced-motion:reduce){svg *{animation:none!important}}
+</style>
 </head>
 <body>
-  <main>
-    <h1>Trioo</h1>
-    <p>Our new website is coming soon.</p>
-    <p lang="ar" dir="rtl">موقعنا الجديد قريباً</p>
-  </main>
+<main>
+<svg viewBox="40 30 800 560" role="img" aria-label="Three women software engineers typing the word Trioo onto a large browser window. The two letter Os are loading spinners.">
+<defs>
+  <g id="body">
+    <path class="ln" d="M-15-90V-12M15-90V-12" stroke="var(--pants)" stroke-width="25" stroke-linecap="butt"/>
+    <path d="M-31-4v-6q0-9 10-9h19v15zM31-4v-6q0-9-10-9H2v15z" fill="var(--shoe)"/>
+    <path d="M-32-5h31v5h-31zM1-5h31v5H1z" fill="#fff"/>
+    <path d="M-9-178H9v24H-9z" fill="var(--skin)"/>
+    <path d="M-36-142q0-19 20-19h32q20 0 20 19l-3 62h-66z" fill="var(--shirt)"/>
+    <path d="M-20-163q20 26 40 0l5 7q-25 30-50 0z" fill="#17323a" opacity=".22"/>
+    <path class="ln" d="M-7-146v17M7-146v17" stroke="#fff" stroke-width="3"/>
+    <path d="M-18-106h36l6 20h-48z" fill="#17323a" opacity=".18"/>
+  </g>
+  <g id="face">
+    <g class="eyes" fill="#17323a"><circle cx="-10" cy="-193" r="3.3"/><circle cx="10" cy="-193" r="3.3"/></g>
+    <path class="ln" d="M-8-181q8 8 16 0" stroke="#17323a" stroke-width="2.8"/>
+    <g fill="#ea6546" opacity=".35"><circle cx="-17" cy="-184" r="4.5"/><circle cx="17" cy="-184" r="4.5"/></g>
+  </g>
+  <g id="ring" fill="none" stroke-width="32">
+    <circle r="65" opacity=".28"/>
+    <circle r="65" pathLength="100" stroke-dasharray="72 28" stroke-linecap="round"/>
+  </g>
+  <g id="desk">
+    <path d="M-62-86H62M-50-86V0M50-86V0" stroke="#17323a" stroke-width="8" fill="none"/>
+    <path d="M-32-128h64l5 38h-74z" fill="#eef3f2" stroke="#17323a" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <clipPath id="base"><path d="M80 90H800V262H80z"/></clipPath>
+</defs>
+
+<path d="M-2000 548H2880V2000H-2000z" fill="#b9ddd3"/>
+
+<!-- browser window, TRIOO typed inside -->
+<rect x="80" y="42" width="720" height="250" rx="14" fill="#fff" stroke="#17323a" stroke-width="6"/>
+<path d="M80 76V56q0-14 14-14H786q14 0 14 14V76z" fill="#17323a"/>
+<circle cx="104" cy="59" r="6" fill="#ea6546"/><circle cx="124" cy="59" r="6" fill="#f4b53a"/><circle cx="144" cy="59" r="6" fill="#5fc0ae"/>
+<rect x="172" y="50" width="360" height="18" rx="9" fill="#34525b"/>
+<g clip-path="url(#base)">
+ <path class="letter key" d="M112 117H224M168 117V270" stroke="#1c7f7a"/>
+ <path class="letter key k2" d="M264 270V117H312a36 36 0 0 1 0 72H264M306 189L350 277" stroke="#ea6546"/>
+ <path class="letter key k3" d="M396 100V270" stroke="#17323a"/>
+</g>
+<g class="key k4"><g transform="translate(511 181)"><use href="#ring" class="cw" stroke="#f4b53a"/></g></g>
+<g class="key k5"><g transform="translate(686 181)"><use href="#ring" class="ccw" stroke="#1c7f7a"/></g></g>
+<path class="caret" d="M781 104V258" stroke="#17323a" stroke-width="6"/>
+
+<!-- engineer 1: interface design on a tablet -->
+<g transform="translate(182 552)" style="--skin:#d99b72;--shirt:#1c7f7a;--pants:#2f5560;--shoe:#ea6546">
+ <g class="bob">
+  <use href="#body"/>
+  <g class="wave"><path class="ln" d="M28-148L58-166L68-204" stroke="#1c7f7a" stroke-width="17"/><circle cx="69" cy="-210" r="9.5" fill="#d99b72"/></g>
+  <path d="M-34-192q0-38 34-38t34 38q0 24 6 40q-18 16-40 16t-40-16q6-16 6-40z" fill="#8b3f5c"/>
+  <ellipse cx="0" cy="-190" rx="23" ry="26" fill="#d99b72"/>
+  <use href="#face"/>
+  <path class="ln" d="M-28-146L-46-112L-22-98" stroke="#156a66" stroke-width="17"/>
+  <g transform="rotate(-8 -8 -104)"><rect x="-30" y="-130" width="62" height="44" rx="5" fill="#fff" stroke="#17323a" stroke-width="4"/><path d="M-24-124h50v7h-50z" fill="#ea6546"/><path d="M-24-113h20v21h-20z" fill="#f4b53a"/><path class="ln" d="M3-110h20M3-102h20M3-94h12" stroke="#1c7f7a" stroke-width="3"/></g>
+  <circle cx="-26" cy="-98" r="9" fill="#d99b72"/>
+ </g>
+</g>
+
+<!-- engineer 2 -->
+<g transform="translate(420 552)" style="--skin:#9a5f3f;--shirt:#ea6546;--pants:#17323a;--shoe:#f4b53a">
+ <g class="bob b2">
+  <g fill="#2b1a18"><circle cx="0" cy="-214" r="24"/><circle cx="-22" cy="-206" r="21"/><circle cx="22" cy="-206" r="21"/><circle cx="-31" cy="-187" r="18"/><circle cx="31" cy="-187" r="18"/><circle cx="-30" cy="-169" r="15"/><circle cx="30" cy="-169" r="15"/></g>
+  <use href="#body"/>
+  <ellipse cx="0" cy="-190" rx="27" ry="27" fill="#9a5f3f"/>
+  <use href="#face"/>
+  <g class="type"><path class="ln" d="M-28-146L-46-114L-20-102" stroke="#cf5033" stroke-width="17"/><circle cx="-16" cy="-101" r="9" fill="#9a5f3f"/></g>
+  <g class="type alt"><path class="ln" d="M28-146L46-114L20-102" stroke="#cf5033" stroke-width="17"/><circle cx="16" cy="-101" r="9" fill="#9a5f3f"/></g>
+ </g>
+ <use href="#desk"/><path class="ln" d="M-7-116l-8 7 8 7M7-116l8 7-8 7" stroke="#ea6546" stroke-width="4"/>
+</g>
+<g transform="translate(474 316)">
+ <path d="M8 0h76q8 0 8 8v52q0 8-8 8H22L2 82L0 60V8q0-8 8-8z" fill="#fff" stroke="#17323a" stroke-width="4" stroke-linejoin="round"/>
+ <g class="code ln" stroke-width="7"><path pathLength="1" d="M31 17L16 34L31 51" stroke="#ea6546"/><path pathLength="1" d="M52 15L41 53" stroke="#f4b53a"/><path pathLength="1" d="M62 17L77 34L62 51" stroke="#1c7f7a"/></g>
+</g>
+
+<!-- engineer 3 -->
+<g transform="translate(664 552)" style="--skin:#efbd97;--shirt:#f4b53a;--pants:#2f5560;--shoe:#1c7f7a">
+ <g class="bob b3">
+  <path d="M-33-192q0-36 33-36t33 36q8 38 3 68h-72q-5-30 3-68z" fill="#5a3022"/>
+  <use href="#body"/>
+  <ellipse cx="0" cy="-190" rx="27" ry="27" fill="#efbd97"/>
+  <path d="M-28-190q-2-32 28-32t28 32q-6-15-18-19q-14 8-38 19z" fill="#5a3022"/>
+  <use href="#face"/>
+  <g class="ln" stroke="#17323a" stroke-width="2.4"><circle cx="-10" cy="-193" r="8"/><circle cx="10" cy="-193" r="8"/><path d="M-2-193h4"/></g>
+  <g class="type alt"><path class="ln" d="M-28-146L-46-114L-20-102" stroke="#d99a20" stroke-width="17"/><circle cx="-16" cy="-101" r="9" fill="#efbd97"/></g>
+  <g class="type"><path class="ln" d="M28-146L46-114L20-102" stroke="#d99a20" stroke-width="17"/><circle cx="16" cy="-101" r="9" fill="#efbd97"/></g>
+ </g>
+ <use href="#desk"/><circle cx="0" cy="-109" r="5" fill="#1c7f7a"/>
+</g>
+<g transform="translate(716 316)">
+ <path d="M8 0h84q8 0 8 8v62q0 8-8 8H22L2 92L0 70V8q0-8 8-8z" fill="#17323a"/>
+ <g class="code ln" stroke-width="5"><path pathLength="1" d="M14 18h34" stroke="#f4b53a"/><path pathLength="1" d="M24 32h54" stroke="#9fe0d2"/><path pathLength="1" d="M24 46h38" stroke="#ff9b80"/><path pathLength="1" d="M14 60h24" stroke="#f4b53a"/></g>
+</g>
+</svg>
+<div class="copy">
+ <h1>Our new website is coming soon</h1>
+ <p lang="ar" dir="rtl">موقعنا الجديد قريباً</p>
+</div>
+</main>
 </body>
 </html>
